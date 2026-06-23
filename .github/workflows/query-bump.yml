@@ -18,7 +18,7 @@ jobs:
       current:       ${{ steps.manifest.outputs.parser_version }}
       lang:          ${{ steps.manifest.outputs.lang }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Read parser manifest
         id: manifest
@@ -94,7 +94,7 @@ jobs:
     if: needs.discover.outputs.needs_bump == 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup query environment
         id: setup

@@ -107,7 +107,7 @@ jobs:
     name: Validate
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       # ── Read parser.json for defaults ─────────────────────────────────
       # Workflow inputs take precedence; parser.json fills in the gaps.
