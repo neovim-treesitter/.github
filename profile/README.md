@@ -1,5 +1,18 @@
 # neovim-treesitter
 
+> [!WARNING]
+> **This organization is deprecated.** The original project,
+> [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter),
+> is actively maintained again and is where nvim-treesitter development happens today.
+> The per-language query repos and parser registry in this org were a
+> distributed-maintenance experiment (2026); they are archived and no longer
+> maintained. Everything below is preserved as a historical record.
+> Thank you to everyone who contributed.
+
+---
+
+# neovim-treesitter
+
 **Distributed tree-sitter query maintenance for Neovim.**
 
 ---
